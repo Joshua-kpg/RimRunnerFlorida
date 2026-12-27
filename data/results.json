@@ -52103,6 +52103,18 @@
    "verified": true,
    "winner": "home"
   },
+  "f30f1bee-635c-4cbb-a002-cb1365f37640": {
+   "awayMp": "4457ac82-cf79-409d-a224-c3364deb8f90",
+   "awayScore": 50,
+   "date": "2026-12-26",
+   "forfeit": false,
+   "homeMp": "6568d881-d39e-45f0-8be0-ac232a0eb2fa",
+   "homeScore": 54,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "f30fdeae-a25e-46a7-bcab-e868be5fbb01": {
    "awayMp": "b1f45b39-5085-4cf0-b096-4d8b2a7da025",
    "awayScore": 49,
